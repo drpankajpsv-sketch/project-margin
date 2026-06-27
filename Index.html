@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf 8">
+        <title>Mount Caramel Book Club</title>
+        <link rel="stylesheet" href="style.css" type="text/css">
+        <style>
+            body{
+                /* first lesson*/
+                background-color: #cef7fa;
+            }
+            
+            header{
+                /*first lesson*/
+                background-color: lightsalmon;
+            }
+
+            nav{
+                /*first lesson*/
+                background-color: lightcoral;
+            }
+
+           #intro{
+                /*first lesson*/
+                background-color: lightsalmon;
+                /*second lesson*/
+                font-family: Arial, Helvetica, sans-serif;
+                /*third lesson*/
+                text-align: center;
+            }
+
+            .main section-content h2 {
+                /*first lesson*/
+                background-color: lightgreen;
+                /*second lesson*/
+                 font-family: Arial, Helvetica, sans-serif;
+                /*third lesson*/
+                padding: 5px; 
+                font size: 24px;
+                text align:center ;
+                margin-bottom: 50px;
+            }
+
+            #bestsellers,
+            footer{
+                /*first lesson*/
+                background-color: lightpink;
+            }
+
+            header,
+            nav,
+            #main-section,
+            #bestsellers,
+            footer {
+                /*first lesson*/
+                border: 1px solid black;
+            }
+
+            header,
+            nav,
+            #main-section {
+                /*first lesson*/
+                border-radius: 10px;
+            }
+
+            header h1 {
+                /*first lesson*/
+                color: ghostwhite;
+                /*second lesson*/
+                font-size: 50px;
+                font-family: Arial, Helvetica, sans-serif;
+                /*third lesson*/
+                margin: 30px;
+            }
+
+            h2,
+            p {
+                /*first lesson*/
+                color: #333333;
+            }
+
+            table,
+            th,
+            td {
+                /*firt lesson*/
+                border: 1px solid black;
+            }
+
+            tr: :last-child {
+                /*first lesson*/
+                color:red ;
+            }
+
+            span {
+                /*first lesson*/
+                color: aquamarine;
+            }
+
+            footer p:first child span {
+                /*first lesson*/
+                color: khaki;
+            }
+
+            teacher info {
+                /*first lesson*/
+                border-radius: 5px;
+                /*third lesson*/
+                margin: 10px;
+                width: 400px;
+                box-shadow: 6px 0px 21px- 3px #333333;
+            }
+
+            button {
+                /*first lesson*/
+                background-color: rgb(215, 165, 255);
+                /*second lesson*/
+                font-size: 2px;
+                font-weight: bold;
+                /*third lesson*/
+                padding: 5px;
+                border-radius: 5px;
+                border: none;
+            }
+
+            /*second lesson*/
+            ul {
+                list-style-type: none;
+            }
+
+            li a {
+                text-decoration: none;
+                color: #333333;
+                font-size: 20px;
+                font-weight: 600;
+            }
+
+            li a :hover {
+                color: red;
+            }
+
+            p {
+                font-size: 18px;
+            }
+
+            h3 {
+                font-size: 20px;
+                font-family: Arial, Helvetica, sans-serif;
+                text-decoration: underline;
+                /*third lesson*/
+                nav li {
+                    margin: 10px;
+                    padding: 5px;
+                    border: 1px solid;
+                    border-radius: 5px;
+                }
+                teacher info div:last- child {
+                    margin-left: 50px;
+                }
+
+                .main-section-content {
+                    padding: 20px;
+                }
+
+                table {
+                    margin: auto;
+                }
+
+                th,
+                td {
+                    padding: 10px;
+                }
+
+                footer {
+                    padding: 20px;
+                }
+
+                #bestsellers-h2 {
+                    padding: 20px;
+                }
+
+                ol li {
+                    margin-bottom: 20px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="grid contaner">
+
+        <!--Heading-->
+        <h1>Mount Caramel Book Club</h1>
+        <img src="data:image/jpeg;base64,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"alt= list of books width="300">
+
+    <!-- Navigation -->
+    <ul>
+        <li><a href="Index.html">Home</a></li>
+        <li><a href="https://dyslexiafoundation.org/books-children-books/" target="_blank">Online Resources</a></li>
+        <li><a href="#">Reading Groups</a></li>
+        <li><a href="#">Contact Us</a></li>
+    </ul>
+
+    <!-- Intro -->
+     <div id="Intro">
+        <h2>Welcome to Mount Caramel Book Club</h2>
+        <p>The Mount Caramel Book Club is an online community of book readers in Mount Caramel school.</p>
+     </div>
+    
+     <!--Main section-->
+     <div id="Main Section">
+
+    <!-- content-1 -->
+    <div class="main section content">
+    <h2>Meet our teachers</h2>
+    <div id="teachers">
+    <div class="teacher info">
+    <div>
+        <img src="data:image/jpeg;base64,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"alt="teacher image"  width="100">
+        </div>
+      <h3>Ms. Emma</h3>
+      <p>She teaches elementary school kids. She has a bachelor's degree in Elementary education</p>
+      </div>
+      </div>
+      <h3>Ms. Caroline</h3>
+      <p>She teaches secondary school and high school kids. She has a Master's of Arts..</p>
+      </div>
+      </div>
+      </div>
+    <!-- content-2 -->
+       <div id="book Reviews" class="main section content">
+        <h2>Book Review</h2>
+        <h3>Alice in the Wonderland</h3>
+        <strong>Amit: </strong><q>I loved reading this book. A must read for everyone.</q>
+        <p><strong>Sekhar: </strong><q>I really enjoyed reading this book</q></p>
+       </div>
+
+       <!--content 3-->
+       <div id="videos"class="main section content">
+        <h2>Related Videos</h2>
+       </div>
+    <video width="480" video hight="360" controls autoplay>
+        source scr= "puglic video mp4" type= "video mp4"
+        </video>
+        <br></br>
+        <iframe width="480" height="360"
+        src="https:// www.youtube.com/enabled oXwL_XRDI g51"
+        title="Youtube video player"></iframe>
+    </div>
+</div>
+<!--content 4(tables)-->
+<div class="main section content">
+        <h2>Opening Timings</h2>
+        <table>
+            <tr>
+             <th>Monday</th>
+             <td>11am- 3pm</td>
+            </tr>
+            <tr>
+            <th>Tuesday</th>
+            <td>11am - 3pm</td>
+            </tr>
+            <tr>
+            <th>Wednesday</th>
+            <td>11am - 3pm</td>
+            <tr/>
+            <tr>
+             <th>Thursday</th>
+             <td>11am- 3pm</td>  
+            </tr>
+            <tr>
+            <th>Friday</th>
+            <td>11am- 3pm</td>
+            </tr>
+            <tr>
+            <th>Saturday</th>
+            <td>11am- 3pm</td>
+            </tr>
+            <tr>
+            <th>Sunday</th>
+            <td>Closed</td>
+            </tr>
+            </tr>
+            </table>
+        </div>
+    </div>
+    <!-- Bestseller Section -->
+     <div id="bestsellers"></div>
+    <h2>Best Sellers</h2>
+    <ol>
+    <em>Charlie and The Chocolate Factory:</em> by <em>Roald Dahl</em><br>
+    <em>The Cat in the Hat:</em> by <em>Dr. Seuss</em><br>
+    <em>The Little Prince:</em> by <em>Antoine de Saint-Exupery</em><br>
+    <em>Where the Wild Things Are:</em> by <em>Maurice Sendak</em><br>
+    </ol>
+    </div>
+    <footer>
+        <!-- Contact Info -->
+    <h2>Contact Us Mrs. Caroline</h2>
+    <p>Phone No: +1124533</p>
+    <address>36th Main, Palm Street, Delhi-36035</address>
+</footer>
+    
+</body>
+
+</html>
